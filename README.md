@@ -9,7 +9,8 @@ I am a **Software Engineer** based in South Tangerang, Indonesia. I build **SaaS
 ### 💼 Professional Experience
 
 **Manufix** — *Frontend Developer → Full-Stack Developer* (Sep 2025 – Present, project-based since Nov 2026)
-- Led the ERP's move to a separate Vue 3 frontend and Laravel API backend, defining the `/api/v1` contract and refactoring nine modules with about 520 feature tests.
+- Led the ERP's move to a separate Vue 3 frontend (piloted in production with one tenant) and Laravel API backend, defining the `/api/v1` contract and refactoring nine modules with about 520 feature tests.
+- Resolved a production incident in which queue workers mixed permission caches between tenants, with a tenant-aware cache fix, safe re-provisioning, and regression tests.
 - Integrated the HRIS into the multi-tenant ERP with per-tenant cookie sessions, one password for HRIS and ERP, and per-action HR permissions.
 - Built the billing schema, backend proration logic, renewal invoicing, and Midtrans payment fixes, and fixed RabbitMQ entitlement sync between the billing panel and the ERP.
 
