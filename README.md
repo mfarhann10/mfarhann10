@@ -13,7 +13,7 @@ I am a **Software Engineer** based in South Tangerang, Indonesia. I build **SaaS
 - Integrated the HRIS into the multi-tenant ERP with per-tenant cookie sessions, one password for HRIS and ERP, and per-action HR permissions.
 - Built the billing schema, backend proration logic, renewal invoicing, and Midtrans payment fixes, and fixed RabbitMQ entitlement sync between the billing panel and the ERP.
 
-**Gogomall** — *React Native / Mobile Engineer* (Jun 2026 – Nov 2026)
+**Gogomall** — *React Native / Mobile Engineer* (Jun 2026 – Dec 2026)
 - Launched a commercial React Native application to production on Android and iOS, delivering 22 feature modules from Figma design to production release.
 - Built real-time mobile chat with Socket.IO, multi-provider payment journeys (QRIS, GoPay, Virtual Account), deep-link/push notification routing, and a 3D product viewer.
 
