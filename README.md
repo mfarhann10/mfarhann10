@@ -9,9 +9,10 @@ I am a **Software Engineer** based in South Tangerang, Indonesia. I build **SaaS
 ### 💼 Professional Experience
 
 **Manufix** — *Frontend Developer → Full-Stack Developer* (Sep 2025 – Present, project-based since Nov 2026)
-- Led the ERP's move to a separate Vue 3 frontend (piloted in production with one tenant) and Laravel API backend, defining the `/api/v1` contract and refactoring nine modules with feature tests.
-- Resolved a production incident in which queue workers mixed permission caches between tenants, with a tenant-aware cache fix, safe re-provisioning, and regression tests.
-- Integrated the HRIS into the multi-tenant ERP with per-tenant cookie sessions, one password for HRIS and ERP, and per-action HR permissions.
+- Led the ERP's move to a separate Vue 3 frontend (piloted in production with one tenant) and Laravel API backend, defining the `/api/v1` contract and refactoring nine modules with feature tests, now in production.
+- Restored service for active tenants on a standby server during a hosting outage, then merged the data created there back into production.
+- Resolved a production incident in which queue workers mixed permission caches between tenants, with a tenant-aware cache fix and regression tests.
+- Leading a staged Laravel 10 to 13 upgrade, and managing the ERP's staging-to-production releases with GitHub Actions CI and Jenkins.
 - Built the billing schema, backend proration logic, renewal invoicing, and Midtrans payment fixes, and fixed RabbitMQ entitlement sync between the billing panel and the ERP.
 
 **Gogomall** — *React Native / Mobile Engineer* (Jun 2026 – Dec 2026)
@@ -30,10 +31,10 @@ I am a **Software Engineer** based in South Tangerang, Indonesia. I build **SaaS
 
 - **Mobile:** React Native, Socket.IO
 - **Frontend:** React.js, Next.js, Vue.js, TypeScript, Tailwind CSS, Zustand, TanStack Query
-- **Backend:** Laravel (Inertia/Livewire), Node.js (Express), RabbitMQ, Supabase, PostgreSQL, MySQL, MongoDB
+- **Backend:** Laravel (Inertia/Livewire), Node.js (Express), RabbitMQ, Redis, Supabase, PostgreSQL, MySQL/MariaDB, MongoDB
 - **Auth & Security:** JWT (HttpOnly Cookies), RBAC, Edge Middleware
 - **Tools:** Vite, React Hook Form, Zod, Midtrans API, Python Flask
-- **Testing & CI/CD:** PHPUnit, Vitest, Playwright, GitHub Actions, Jenkins
+- **Testing & CI/CD:** PHPUnit, Vitest, Playwright, GitHub Actions, Jenkins, Linux (Ubuntu, systemd)
 
 ---
 
