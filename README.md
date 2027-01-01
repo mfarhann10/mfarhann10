@@ -10,9 +10,10 @@ I am a **Software Engineer** based in South Tangerang, Indonesia. I build **SaaS
 
 **Manufix** — *Frontend Developer → Full-Stack Developer* (Sep 2025 – Present, project-based since Nov 2026)
 - Led the ERP's move to a separate Vue 3 frontend (piloted in production with one tenant) and Laravel API backend, defining the `/api/v1` contract and refactoring nine modules with feature tests, now in production.
+- Work directly with the CEO on business process decisions for billing and the ERP, and review large feature changes for security and edge cases before release.
 - Restored service for active tenants on a standby server during a hosting outage, then merged the data created there back into production.
 - Resolved a production incident in which queue workers mixed permission caches between tenants, with a tenant-aware cache fix and regression tests.
-- Leading a staged Laravel 10 to 13 upgrade, and managing the ERP's staging-to-production releases with GitHub Actions CI and Jenkins.
+- Leading a staged Laravel 10 to 13 upgrade, with Laravel 11 now in production, and managing the ERP's staging-to-production releases with GitHub Actions CI and Jenkins.
 - Built the billing schema, backend proration logic, renewal invoicing, and Midtrans payment fixes, and fixed RabbitMQ entitlement sync between the billing panel and the ERP.
 
 **Gogomall** — *React Native / Mobile Engineer* (Jun 2026 – Dec 2026)
